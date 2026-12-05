@@ -55,7 +55,7 @@ flowchart LR
 | **Veritabanı & Arama** | PostgreSQL, pgvector, Supabase (Auth + RLS) |
 | **Yapay Zeka** | Gemini, Groq, Cerebras (Failover), Vision AI, Multilingual Sentence Embeddings |
 | **Frontend** | Next.js 15, React 19, Tailwind CSS v4, Radix UI / shadcn/ui, Recharts |
-| **Gözlemlenebilirlik** | Structlog, Sentry, OpenTelemetry |
+| **Gözlemlenebilirlik** | Structlog, Sentry , OpenTelemetry |
 
 ---
 
