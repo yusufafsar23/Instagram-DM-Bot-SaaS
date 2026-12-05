@@ -64,7 +64,7 @@ flowchart LR
 
 
 ### Yönetim Paneli
-![Dashboard](assets/dashboard.png)
+![Dashboard](assets/dashboard-overview.png)
 ![Main Page](assets/mainpage.png)
 
 ---
