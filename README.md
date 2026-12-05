@@ -59,16 +59,13 @@ flowchart LR
 
 ---
 
-## Demo & Ekran Görüntüleri
+## Ekran Görüntüleri
 
-<!-- GitHub issue/PR alanına sürükleyip yüklediğin video linkini buraya yapıştırabilirsin -->
-### Canlı DM Demo
-_Kısa demo videosu buraya eklenecek._
+
 
 ### Yönetim Paneli
 ![Dashboard](assets/dashboard.png)
-![Canlı Destek Devri](assets/handoff.png)
-![Ürün Kataloğu ve RAG](assets/catalog-rag.png)
+![Main Page](assets/mainpage.png)
 
 ---
 
